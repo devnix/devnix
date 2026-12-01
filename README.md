@@ -14,7 +14,7 @@ I'm a software developer who enjoys open source and talking about PHP. A few thi
 - [devnix/burnbar](https://github.com/devnix/burnbar) (4 weeks ago)
 - [devnix/skills](https://github.com/devnix/skills) (1 month ago)
 - [CuyZ/Valinor](https://github.com/CuyZ/Valinor) (3 months ago)
-- [AvaiBookSports/omnipay-paypal-checkout](https://github.com/AvaiBookSports/omnipay-paypal-checkout) (5 months ago)
+- [AvaiBookSports/omnipay-paypal-checkout](https://github.com/AvaiBookSports/omnipay-paypal-checkout) (6 months ago)
 - [devnix/fistro-public-license](https://github.com/devnix/fistro-public-license) (6 months ago)
 - [devnix/chiskillto](https://github.com/devnix/chiskillto) (6 months ago)
 - [AvaiBookSports/omnipay-redsys](https://github.com/AvaiBookSports/omnipay-redsys) (6 months ago)
@@ -56,8 +56,8 @@ I'm a software developer who enjoys open source and talking about PHP. A few thi
 #### 🔨 My recent Pull Requests
 
 - [fix(analyzer): substitute receiver templates in Closure::fromCallable (#2683)](https://github.com/carthage-software/mago/pull/2684) on [carthage-software/mago](https://github.com/carthage-software/mago) (3 weeks ago)
-- [feat: make every bar optional with a width of 0](https://github.com/devnix/burnbar/pull/13) on [devnix/burnbar](https://github.com/devnix/burnbar) (4 weeks ago)
-- [feat: show the git branch, shorten $HOME to ~ in {cwd}](https://github.com/devnix/burnbar/pull/12) on [devnix/burnbar](https://github.com/devnix/burnbar) (4 weeks ago)
+- [feat: make every bar optional with a width of 0](https://github.com/devnix/burnbar/pull/13) on [devnix/burnbar](https://github.com/devnix/burnbar) (1 month ago)
+- [feat: show the git branch, shorten $HOME to ~ in {cwd}](https://github.com/devnix/burnbar/pull/12) on [devnix/burnbar](https://github.com/devnix/burnbar) (1 month ago)
 - [fix!: restart the cache timer only on evidence, never guess the TTL](https://github.com/devnix/burnbar/pull/11) on [devnix/burnbar](https://github.com/devnix/burnbar) (1 month ago)
 - [feat: show a stale spend reading with ~, back off failed refreshes](https://github.com/devnix/burnbar/pull/10) on [devnix/burnbar](https://github.com/devnix/burnbar) (1 month ago)
 - [feat: daily {miss} prices from models.dev](https://github.com/devnix/burnbar/pull/9) on [devnix/burnbar](https://github.com/devnix/burnbar) (1 month ago)
