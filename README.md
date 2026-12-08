@@ -13,7 +13,7 @@ I'm a software developer who enjoys open source and talking about PHP. A few thi
 
 - [devnix/burnbar](https://github.com/devnix/burnbar) (1 month ago)
 - [devnix/skills](https://github.com/devnix/skills) (1 month ago)
-- [CuyZ/Valinor](https://github.com/CuyZ/Valinor) (3 months ago)
+- [CuyZ/Valinor](https://github.com/CuyZ/Valinor) (4 months ago)
 - [AvaiBookSports/omnipay-paypal-checkout](https://github.com/AvaiBookSports/omnipay-paypal-checkout) (6 months ago)
 - [devnix/fistro-public-license](https://github.com/devnix/fistro-public-license) (6 months ago)
 - [devnix/chiskillto](https://github.com/devnix/chiskillto) (6 months ago)
