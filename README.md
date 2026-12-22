@@ -11,8 +11,8 @@ I'm a software developer who enjoys open source and talking about PHP. A few thi
 
 #### 💻 What I'm currently working on
 
-- [AvaiBookSports/omnipay-redsys](https://github.com/AvaiBookSports/omnipay-redsys) (today)
-- [devnix/skills](https://github.com/devnix/skills) (3 days ago)
+- [AvaiBookSports/omnipay-redsys](https://github.com/AvaiBookSports/omnipay-redsys) (1 day ago)
+- [devnix/skills](https://github.com/devnix/skills) (4 days ago)
 - [devnix/burnbar](https://github.com/devnix/burnbar) (1 month ago)
 - [CuyZ/Valinor](https://github.com/CuyZ/Valinor) (4 months ago)
 - [AvaiBookSports/omnipay-paypal-checkout](https://github.com/AvaiBookSports/omnipay-paypal-checkout) (6 months ago)
@@ -26,7 +26,7 @@ I'm a software developer who enjoys open source and talking about PHP. A few thi
 
 #### 🔭 Latest releases I've contributed to
 
-- [CuyZ/Valinor](https://github.com/CuyZ/Valinor) ([2.8.1](https://github.com/CuyZ/Valinor/releases/tag/2.8.1), 5 days ago)
+- [CuyZ/Valinor](https://github.com/CuyZ/Valinor) ([2.8.1](https://github.com/CuyZ/Valinor/releases/tag/2.8.1), 6 days ago)
 - [devnix/burnbar](https://github.com/devnix/burnbar) ([0.4.1](https://github.com/devnix/burnbar/releases/tag/0.4.1), 1 month ago)
 - [AvaiBookSports/omnipay-paypal-checkout](https://github.com/AvaiBookSports/omnipay-paypal-checkout) ([0.2](https://github.com/AvaiBookSports/omnipay-paypal-checkout/releases/tag/0.2), 3 months ago)
 - [thephpleague/flysystem-bundle](https://github.com/thephpleague/flysystem-bundle) ([3.7.1](https://github.com/thephpleague/flysystem-bundle/releases/tag/3.7.1), 4 months ago)
@@ -53,7 +53,7 @@ I'm a software developer who enjoys open source and talking about PHP. A few thi
 
 #### 🔨 My recent Pull Requests
 
-- [Report @see tags that reference unknown symbols](https://github.com/phpstan/phpstan-src/pull/7490) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (2 days ago)
+- [Report @see tags that reference unknown symbols](https://github.com/phpstan/phpstan-src/pull/7490) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (3 days ago)
 - [fix(analyzer): substitute receiver templates in Closure::fromCallable (#2683)](https://github.com/carthage-software/mago/pull/2684) on [carthage-software/mago](https://github.com/carthage-software/mago) (1 month ago)
 - [feat: make every bar optional with a width of 0](https://github.com/devnix/burnbar/pull/13) on [devnix/burnbar](https://github.com/devnix/burnbar) (1 month ago)
 - [feat: show the git branch, shorten $HOME to ~ in {cwd}](https://github.com/devnix/burnbar/pull/12) on [devnix/burnbar](https://github.com/devnix/burnbar) (1 month ago)
