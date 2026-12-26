@@ -11,7 +11,7 @@ I'm a software developer who enjoys open source and talking about PHP. A few thi
 
 #### 💻 What I'm currently working on
 
-- [AvaiBookSports/omnipay-redsys](https://github.com/AvaiBookSports/omnipay-redsys) (4 days ago)
+- [AvaiBookSports/omnipay-redsys](https://github.com/AvaiBookSports/omnipay-redsys) (5 days ago)
 - [devnix/skills](https://github.com/devnix/skills) (1 week ago)
 - [devnix/burnbar](https://github.com/devnix/burnbar) (1 month ago)
 - [CuyZ/Valinor](https://github.com/CuyZ/Valinor) (4 months ago)
@@ -53,7 +53,7 @@ I'm a software developer who enjoys open source and talking about PHP. A few thi
 
 #### 🔨 My recent Pull Requests
 
-- [Report @see tags that reference unknown symbols](https://github.com/phpstan/phpstan-src/pull/7490) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (6 days ago)
+- [Report @see tags that reference unknown symbols](https://github.com/phpstan/phpstan-src/pull/7490) on [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) (1 week ago)
 - [fix(analyzer): substitute receiver templates in Closure::fromCallable (#2683)](https://github.com/carthage-software/mago/pull/2684) on [carthage-software/mago](https://github.com/carthage-software/mago) (1 month ago)
 - [feat: make every bar optional with a width of 0](https://github.com/devnix/burnbar/pull/13) on [devnix/burnbar](https://github.com/devnix/burnbar) (1 month ago)
 - [feat: show the git branch, shorten $HOME to ~ in {cwd}](https://github.com/devnix/burnbar/pull/12) on [devnix/burnbar](https://github.com/devnix/burnbar) (1 month ago)
