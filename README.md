@@ -11,7 +11,7 @@ I'm a software developer who enjoys open source and talking about PHP. A few thi
 
 #### 💻 What I'm currently working on
 
-- [AvaiBookSports/omnipay-redsys](https://github.com/AvaiBookSports/omnipay-redsys) (6 days ago)
+- [AvaiBookSports/omnipay-redsys](https://github.com/AvaiBookSports/omnipay-redsys) (1 week ago)
 - [devnix/skills](https://github.com/devnix/skills) (1 week ago)
 - [devnix/burnbar](https://github.com/devnix/burnbar) (1 month ago)
 - [CuyZ/Valinor](https://github.com/CuyZ/Valinor) (4 months ago)
