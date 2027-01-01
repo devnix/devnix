@@ -12,8 +12,8 @@ I'm a software developer who enjoys open source and talking about PHP. A few thi
 #### 💻 What I'm currently working on
 
 - [AvaiBookSports/omnipay-redsys](https://github.com/AvaiBookSports/omnipay-redsys) (1 week ago)
-- [devnix/skills](https://github.com/devnix/skills) (1 week ago)
-- [devnix/burnbar](https://github.com/devnix/burnbar) (1 month ago)
+- [devnix/skills](https://github.com/devnix/skills) (2 weeks ago)
+- [devnix/burnbar](https://github.com/devnix/burnbar) (2 months ago)
 - [CuyZ/Valinor](https://github.com/CuyZ/Valinor) (4 months ago)
 - [AvaiBookSports/omnipay-paypal-checkout](https://github.com/AvaiBookSports/omnipay-paypal-checkout) (7 months ago)
 - [devnix/chiskillto](https://github.com/devnix/chiskillto) (7 months ago)
@@ -27,7 +27,7 @@ I'm a software developer who enjoys open source and talking about PHP. A few thi
 #### 🔭 Latest releases I've contributed to
 
 - [CuyZ/Valinor](https://github.com/CuyZ/Valinor) ([2.8.1](https://github.com/CuyZ/Valinor/releases/tag/2.8.1), 2 weeks ago)
-- [devnix/burnbar](https://github.com/devnix/burnbar) ([0.4.1](https://github.com/devnix/burnbar/releases/tag/0.4.1), 1 month ago)
+- [devnix/burnbar](https://github.com/devnix/burnbar) ([0.4.1](https://github.com/devnix/burnbar/releases/tag/0.4.1), 2 months ago)
 - [AvaiBookSports/omnipay-paypal-checkout](https://github.com/AvaiBookSports/omnipay-paypal-checkout) ([0.2](https://github.com/AvaiBookSports/omnipay-paypal-checkout/releases/tag/0.2), 3 months ago)
 - [thephpleague/flysystem-bundle](https://github.com/thephpleague/flysystem-bundle) ([3.7.1](https://github.com/thephpleague/flysystem-bundle/releases/tag/3.7.1), 4 months ago)
 - [AvaiBookSports/omnipay-redsys](https://github.com/AvaiBookSports/omnipay-redsys) ([0.2](https://github.com/AvaiBookSports/omnipay-redsys/releases/tag/0.2), 7 months ago)
